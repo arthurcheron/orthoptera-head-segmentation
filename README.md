@@ -87,7 +87,7 @@ GitHub repository: [https://github.com/arthurcheron/orthoptera-head-segmentation
 ## Training data
 
 Specimens were stained with 1% Lugol's solution (I₂) for 48 hours and
-scanned via X-ray micro-computed tomography (voxel size 0.0015–0.0044 mm
+scanned via X-ray micro-computed tomography (voxel size 0.0015–0.0044s mm
 depending on species/specimen), following a protocol adapted from
 Yoneda et al. (2025).
 
@@ -132,19 +132,22 @@ beyond Orthoptera is primarily texture-driven rather than position-driven.
 
 If you use these models, please cite:
 
-```
-Chéron Arthur, Shinichi Morita, Naoki Morimoto, Takahiro Ohde. (2026). A Generalizable Deep Learning Model for Automated 3D Segmentation of Orthopteran Head Anatomy in Micro-CT. bioRxiv.
-DOI: [to be added upon bioRxiv publication]
-```
+
+CHÉRON, Arthur; MORITA, Shinichi; MORIMOTO, Naoki; OHDE, Takahiro. A
+Generalizable Deep Learning Model for Automated 3D Segmentation of
+Orthopteran Head Anatomy in Micro-CT. bioRxiv. 2026. Available from
+DOI: [https://doi.org/10.64898/2026.08.12.744546](https://doi.org/10.64898/2026.08.12.744546)
+
 The trained models are archived separately on Zenodo:
 DOI: 10.5281/zenodo.21617087
 
 Please also cite the underlying framework:
 
-> ISENSEE, Fabian; JAEGER, Paul F.; KOHL, Simon A. A.; PETERSEN, Jens; MAIER-
+ISENSEE, Fabian; JAEGER, Paul F.; KOHL, Simon A. A.; PETERSEN, Jens; MAIER-
 HEIN, Klaus H. nnU-Net: a self-configuring method for deep learning-based biomed-
 ical image segmentation. Nature Methods. 2021, vol. 18, pp. 203–211. Available from
 DOI: 10.1038/s41592-020-01008-z
+
 
 ## License
 
@@ -153,9 +156,9 @@ this material for any purpose, provided appropriate credit is given.
 
 ## Contact
 
-Arthur Chéron
+Arthur Chéron arthur.chrn[.a.t.]gmail.com
 Intern in Laboratory of Insect Physiology, Department of Applied Biosciences, Graduate School of Agriculture, Kyoto University.
-Supervisor: Takahiro Ohde, Assistant Professor
+Supervisor: Takahiro Ohde, Assistant Professor ohde.nu[.a.t.]gmail.com
 
 
 Python script development for data conversion, label remapping, and
